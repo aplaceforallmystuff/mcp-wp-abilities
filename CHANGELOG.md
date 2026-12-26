@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-26
+
+### Security
+
+- Updated the locked dependencies `cross-spawn` to 7.1.2 and `hono` to 4.13.28 to address security advisories.
+
 ## [1.0.2] - 2026-11-16
 
 ### Security
